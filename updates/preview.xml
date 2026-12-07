@@ -5,15 +5,15 @@
     <link>https://github.com/qiuzhijin/UGSync-Syncthing-Selector/releases</link>
     <description>UGSync Syncthing Selector preview updates</description>
     <item>
-      <title>UGSync v56</title>
-      <sparkle:version>56</sparkle:version>
-      <sparkle:shortVersionString>v56</sparkle:shortVersionString>
+      <title>UGSync v57</title>
+      <sparkle:version>57</sparkle:version>
+      <sparkle:shortVersionString>v57</sparkle:shortVersionString>
       <enclosure
-        url="https://github.com/qiuzhijin/UGSync-Syncthing-Selector/releases/download/v0.1.56/UGSync-Setup-v0.1.56-x64.exe"
-        length="45908237"
+        url="https://github.com/qiuzhijin/UGSync-Syncthing-Selector/releases/download/v0.1.57/UGSync-Setup-v0.1.57-x64.exe"
+        length="45919004"
         type="application/octet-stream"
         sparkle:os="windows-x64"
-        sparkle:edSignature="sg++jli0BxBra81oHaAdMNXM8Z6uyr7R3M6NnTLn7JSrPnI7Z32govbwhRWlTzQq4qUYj9zmlaYHq9gSj4G1Ag==" />
+        sparkle:edSignature="US5ao1ZS3v9EQeit/VK7OcxiRBOaAErBNGNHApG37AzYcnzBK00lTK6ZBra9pzDJLHGktEPe0wZap5GtbK5zDQ==" />
     </item>
   </channel>
 </rss>
